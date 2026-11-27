@@ -23,7 +23,6 @@
     <text>
         <body>
             <head>VICAV Corpus ODD</head>
-            </div>
             <div>
                 <head>Formal Specification</head>
                 <schemaSpec ident="vicav_corpus" start="teiCorpus">
