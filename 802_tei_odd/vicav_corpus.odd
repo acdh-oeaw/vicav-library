@@ -26,11 +26,11 @@
             <div>
                 <head>Formal Specification</head>
                 <schemaSpec ident="vicav_corpus" start="teiCorpus">
-                    <moduleRef key="header" include="availability catRef keywords change distributor encodingDesc fileDesc funder idno licence listPrefixDef notesStmt prefixDef profileDesc publicationStmt revisionDesc sourceDesc tagsDecl teiHeader textClass titleStmt" />
+                    <moduleRef key="header" include="availability category catDesc catRef keywords change classDecl distributor encodingDesc fileDesc funder idno licence listPrefixDef notesStmt prefixDef profileDesc publicationStmt revisionDesc sourceDesc tagsDecl taxonomy teiHeader textClass titleStmt" />
                     <moduleRef key="core" include="teiCorpus address addrLine author date desc head media name note p ptr publisher pubPlace ref respStmt resp title term" />
                     <moduleRef key="tei" />
                     <moduleRef key="tagdocs" include="att code gi" />
-                    <moduleRef key="namesdates" include="listPerson forename surname orgName person persName place placeName" />
+                    <moduleRef key="namesdates" include="birth forename langKnowledge langKnown listPerson orgName persName person place placeName surname" />
                     <moduleRef key="textstructure" include="body div TEI text" />
                     <moduleRef key="corpus" include="particDesc settingDesc setting" />
                     <moduleRef key="spoken" include="recording recordingStmt" />
