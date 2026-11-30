@@ -27,13 +27,14 @@
                 <head>Formal Specification</head>
                 <schemaSpec ident="vicav_corpus" start="teiCorpus">
                     <moduleRef key="header" include="availability category catDesc catRef keywords change classDecl distributor encodingDesc fileDesc funder idno licence listPrefixDef notesStmt prefixDef profileDesc publicationStmt revisionDesc sourceDesc tagsDecl taxonomy teiHeader textClass titleStmt" />
-                    <moduleRef key="core" include="teiCorpus address addrLine author date desc head media name note p ptr publisher pubPlace ref respStmt resp title term" />
+                    <moduleRef key="core" include="address addrLine author date desc gap head label media name note p ptr publisher pubPlace ref respStmt resp teiCorpus title term" />
                     <moduleRef key="tei" />
                     <moduleRef key="tagdocs" include="att code gi" />
-                    <moduleRef key="namesdates" include="birth forename langKnowledge langKnown listPerson orgName persName person place placeName surname" />
+                    <moduleRef key="namesdates" include="affiliation birth forename langKnowledge langKnown listPerson orgName persName person place placeName state surname" />
                     <moduleRef key="textstructure" include="body div TEI text" />
                     <moduleRef key="corpus" include="particDesc settingDesc setting" />
                     <moduleRef key="spoken" include="recording recordingStmt" />
+                    <moduleRef key="linking" include="ab standOff"/>
                     <elementSpec ident="funder" module="header" mode="change">
                         <content>
                             <sequence>
@@ -64,7 +65,7 @@
                                 <elementRef key="pubPlace" minOccurs="1" maxOccurs="1" />
                                 <elementRef key="address" minOccurs="0" maxOccurs="1" />
                                 <elementRef key="availability" minOccurs="1" maxOccurs="1" />
-                                <elementRef key="idno" minOccurs="1" maxOccurs="1" />
+                                <elementRef key="idno" minOccurs="1" maxOccurs="2" />
                             </sequence>
                         </content>
                     </elementSpec>
@@ -75,11 +76,14 @@
                     </elementSpec>
                     <elementSpec ident="profileDesc" module="header" mode="change">
                         <content>
-                            <sequence>
-                                <elementRef key="particDesc" minOccurs="1" maxOccurs="1" />
-                                <elementRef key="settingDesc" minOccurs="1" maxOccurs="1" />
-                                <elementRef key="textClass" minOccurs="1" maxOccurs="1" />
-                            </sequence>
+                            <alternate minOccurs="1" maxOccurs="1">
+                                <elementRef key="particDesc"/>
+                                <sequence>
+                                    <elementRef key="particDesc"/>
+                                    <elementRef key="settingDesc"/>
+                                    <elementRef key="textClass"/>
+                                </sequence>
+                            </alternate>
                         </content>
                     </elementSpec>
                     <elementSpec ident="particDesc" module="corpus" mode="change">
