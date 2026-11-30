@@ -27,7 +27,7 @@
                 <head>Formal Specification</head>
                 <schemaSpec ident="vicav_corpus" start="teiCorpus">
                     <moduleRef key="header" include="availability catRef keywords change distributor encodingDesc fileDesc funder idno licence listPrefixDef notesStmt prefixDef profileDesc publicationStmt revisionDesc sourceDesc tagsDecl teiHeader textClass titleStmt" />
-                    <moduleRef key="core" include="teiCorpus address addrLine author date desc head media name note p publisher pubPlace ref respStmt resp title term" />
+                    <moduleRef key="core" include="teiCorpus address addrLine author date desc head media name note p ptr publisher pubPlace ref respStmt resp title term" />
                     <moduleRef key="tei" />
                     <moduleRef key="tagdocs" include="att code gi" />
                     <moduleRef key="namesdates" include="listPerson forename surname orgName person persName place placeName" />
@@ -196,10 +196,13 @@
                     </elementSpec>
                     <elementSpec ident="sourceDesc" module="header" mode="change">
                         <content>
-                            <sequence>
-                                <elementRef key="recordingStmt" minOccurs="1" maxOccurs="1" />
-                                <elementRef key="biblStruct" minOccurs="0" maxOccurs="1" />
-                            </sequence>
+                            <alternate minOccurs="1" maxOccurs="1">
+                                <elementRef key="p"/>
+                                <sequence>
+                                    <elementRef key="recordingStmt"/>
+                                    <elementRef key="biblStruct" minOccurs="0" maxOccurs="1" />
+                                </sequence>
+                            </alternate>
                         </content>
                     </elementSpec>
                     <elementSpec ident="settingDesc" module="corpus" mode="change">
