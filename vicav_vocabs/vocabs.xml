@@ -299,12 +299,139 @@
           </category>
         </taxonomy>
         
-        <taxonomy xml:id="gramTerms">
-          <category xml:id="pos">
-            <catDesc xml:lang="en">
-              <term>noun</term>
-            </catDesc>
-          </category>
+        
+        <taxonomy xml:id="case">
+          <category xml:id="case.vocative"><catDesc xml:lang="en"><term>vocative</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="degree">
+          <category xml:id="degree.elative"><catDesc xml:lang="en"><term>elative</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="derivedVerbClass">
+          <category xml:id="derivedVerbClass.I"><catDesc xml:lang="en"><term>I</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.II"><catDesc xml:lang="en"><term>II</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.III"><catDesc xml:lang="en"><term>III</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.Iq"><catDesc xml:lang="en"><term>Iq</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.IIIō"><catDesc xml:lang="en"><term>IIIō</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.VIII"><catDesc xml:lang="en"><term>VIII</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.VII"><catDesc xml:lang="en"><term>VII</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.IV"><catDesc xml:lang="en"><term>IV</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.IX"><catDesc xml:lang="en"><term>IX</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.X"><catDesc xml:lang="en"><term>X</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.VI"><catDesc xml:lang="en"><term>VI</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.V"><catDesc xml:lang="en"><term>V</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.IIq"><catDesc xml:lang="en"><term>IIq</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.VIe"><catDesc xml:lang="en"><term>VIe</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.īI"><catDesc xml:lang="en"><term>īI</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.IIIē"><catDesc xml:lang="en"><term>IIIē</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.IIquint"><catDesc xml:lang="en"><term>IIquint</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.V_VII"><catDesc xml:lang="en"><term>V+VII</term></catDesc></category>          
+          <category xml:id="derivedVerbClass.iI"><catDesc xml:lang="en"><term>iI</term></catDesc></category>
+        </taxonomy>
+        
+        <taxonomy xml:id="gender">
+          <category xml:id="gender.feminine"><catDesc xml:lang="en"><term>feminine</term></catDesc></category>                   
+          <category xml:id="gender.masculine"><catDesc xml:lang="en"><term>masculine</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="inflectionType">
+          <category xml:id="inflectionType.invariable"><catDesc xml:lang="en"><term>invariable</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="msd">
+          <category xml:id="msd.activeParticiple"><catDesc xml:lang="en"><term>activeParticiple</term></catDesc></category>          
+          <category xml:id="msd.passiveParticiple"><catDesc xml:lang="en"><term>passiveParticiple</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="nominalState">
+          <category xml:id="nominalState.construct"><catDesc xml:lang="en"><term>construct</term>: abū- (Shawi)</catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="number">
+          <category xml:id="number.dual"><catDesc xml:lang="en"><term>dual</term></catDesc></category>                   
+          <category xml:id="number.plural"><catDesc xml:lang="en"><term>plural</term></catDesc></category>                   
+          <category xml:id="number.singular"><catDesc xml:lang="en"><term>singular</term></catDesc></category>          
+        </taxonomy>
+        
+        <taxonomy xml:id="person">
+          <category xml:id="person.1"><catDesc xml:lang="en"><term>1</term></catDesc></category>                   
+          <category xml:id="person.2"><catDesc xml:lang="en"><term>2</term></catDesc></category>                   
+          <category xml:id="person.3"><catDesc xml:lang="en"><term>3</term></catDesc></category>          
+        </taxonomy>
+        
+        <taxonomy xml:id="polarity">
+          <category xml:id="polarity.negative"><catDesc xml:lang="en"><term>negative</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="pos">
+          <category xml:id="pos.absolutePronoun"><catDesc xml:lang="en"><term>absolutePronoun</term></catDesc></category>
+          <category xml:id="pos.adjective"><catDesc xml:lang="en"><term>adjective</term></catDesc>          </category>
+          <category xml:id="pos.adjectivePhrase"><catDesc xml:lang="en"><term>adjectivePhrase</term></catDesc></category>
+          <category xml:id="pos.adverb"><catDesc xml:lang="en"><term>adverb</term></catDesc></category>
+          <category xml:id="pos.adverbialPhrase"><catDesc xml:lang="en"><term>adverbialPhrase</term></catDesc></category>
+          <category xml:id="pos.auxiliary"><catDesc xml:lang="en"><term>auxiliary</term></catDesc></category>
+          <category xml:id="pos.collectiveNoun"><catDesc xml:lang="en"><term>collectiveNoun</term></catDesc></category>
+          <category xml:id="pos.complementizerParticle"><catDesc xml:lang="en"><term>complementizerParticle</term></catDesc></category>
+          <category xml:id="pos.complexPreposition"><catDesc xml:lang="en"><term>complexPreposition</term></catDesc></category>
+          <category xml:id="pos.conjunction"><catDesc xml:lang="en"><term>conjunction</term></catDesc></category>
+          <category xml:id="pos.copula"><catDesc xml:lang="en"><term>copula</term></catDesc></category>
+          <category xml:id="pos.defArticle"><catDesc xml:lang="en"><term>defArticle</term></catDesc></category>
+          <category xml:id="pos.demonstrative"><catDesc xml:lang="en"><term>demonstrative</term></catDesc></category>
+          <category xml:id="pos.demonstrativeParticle"><catDesc xml:lang="en"><term>demonstrativeParticle</term></catDesc></category>
+          <category xml:id="pos.demonstrativePronoun"><catDesc xml:lang="en"><term>demonstrativePronoun</term></catDesc></category>
+          <category xml:id="pos.demonstrativePronounDistal"><catDesc xml:lang="en"><term>demonstrativePronounDistal</term></catDesc></category>
+          <category xml:id="pos.demonstrativePronounProximal"><catDesc xml:lang="en"><term>demonstrativePronounProximal</term></catDesc></category>
+          <category xml:id="pos.discourseParticle"><catDesc xml:lang="en"><term>discourseParticle</term></catDesc></category>
+          <category xml:id="pos.existentialMarker"><catDesc xml:lang="en"><term>existentialMarker</term></catDesc></category>
+          <category xml:id="pos.fractionalNumeral"><catDesc xml:lang="en"><term>fractionalNumeral</term></catDesc></category>
+          <category xml:id="pos.genitiveMarker"><catDesc xml:lang="en"><term>genitiveMarker</term></catDesc></category>            
+          <category xml:id="pos.genitiveParticle"><catDesc xml:lang="en"><term>genitiveParticle</term></catDesc></category>            
+          <category xml:id="pos.indefArticle"><catDesc xml:lang="en"><term>indefArticle</term></catDesc></category>
+          <category xml:id="pos.instanceNoun"><catDesc xml:lang="en"><term>instanceNoun</term></catDesc></category>
+          <category xml:id="pos.indefinitePronoun"><catDesc xml:lang="en"><term>indefinitePronoun</term></catDesc></category>
+          <category xml:id="pos.interjection"><catDesc xml:lang="en"><term>interjection</term></catDesc></category>
+          <category xml:id="pos.interrogative"><catDesc xml:lang="en"><term>interrogative</term></catDesc></category>
+          <category xml:id="pos.interrogativeAdverb"><catDesc xml:lang="en"><term>interrogativeAdverb</term></catDesc></category>
+          <category xml:id="pos.interrogativePronoun"><catDesc xml:lang="en"><term>interrogativePronoun</term></catDesc></category>
+          <category xml:id="pos.lightVerbConstruction"><catDesc xml:lang="en"><term>lightVerbConstruction</term>: e.g. sāwa üzülme (Shawi)</catDesc></category>
+          <category xml:id="pos.modal"><catDesc xml:lang="en"><term>modal</term></catDesc></category>
+          <category xml:id="pos.modalVerb"><catDesc xml:lang="en"><term>modalVerb</term></catDesc></category>
+          <!-- <category xml:id="pos.negation"><catDesc xml:lang="en"><term>negation</term></catDesc></category> -->
+          <category xml:id="pos.negationParticle"><catDesc xml:lang="en"><term>negationParticle</term></catDesc></category>
+          <category xml:id="pos.nomenVicis"><catDesc xml:lang="en"><term>nomenVicis</term></catDesc></category>
+          <category xml:id="pos.nominalLinker"><catDesc xml:lang="en"><term>nominalLinker</term></catDesc></category>
+          <category xml:id="pos.noun"><catDesc xml:lang="en"><term>noun</term></catDesc></category>
+          <category xml:id="pos.nounPhrase"><catDesc xml:lang="en"><term>nounPhrase</term></catDesc></category>
+          <category xml:id="pos.numeral"><catDesc xml:lang="en"><term>numeral</term></catDesc></category>
+          <category xml:id="pos.ordinalNumeral"><catDesc xml:lang="en"><term>ordinalNumeral</term></catDesc></category>
+          <category xml:id="pos.particle"><catDesc xml:lang="en"><term>particle</term>: fall-back option for uninflected forms that can not be placed in another category</catDesc></category>
+          <category xml:id="pos.personalPronoun"><catDesc xml:lang="en"><term>personalPronoun</term></catDesc></category>
+          <category xml:id="pos.preposition"><catDesc xml:lang="en"><term>preposition</term></catDesc></category>
+          <category xml:id="pos.prepositionalPhrase"><catDesc xml:lang="en"><term>prepositionalPhrase</term></catDesc></category>
+          <category xml:id="pos.presentative"><catDesc xml:lang="en"><term>presentative</term></catDesc></category>
+          <category xml:id="pos.presentativeParticleDistal"><catDesc xml:lang="en"><term>presentativeParticleDistal</term></catDesc></category>
+          <category xml:id="pos.presentativeParticleProximal"><catDesc xml:lang="en"><term>presentativeParticleProximal</term></catDesc></category>
+          <category xml:id="pos.pronominalSuffix"><catDesc xml:lang="en"><term>pronominalSuffix</term></catDesc></category>
+          <category xml:id="pos.pronoun"><catDesc xml:lang="en"><term>pronoun</term></catDesc></category>
+          <category xml:id="pos.properNoun"><catDesc xml:lang="en"><term>properNoun</term></catDesc></category>
+          <category xml:id="pos.pseudoVerb"><catDesc xml:lang="en"><term>pseudoVerb</term>: bidd- (Shawi)</catDesc></category>
+          <category xml:id="pos.quantifier"><catDesc xml:lang="en"><term>quantifier</term>: guṭma (Shawi)</catDesc></category>
+          <category xml:id="pos.reflexivePronoun"><catDesc xml:lang="en"><term>reflexivePronoun</term></catDesc></category>
+          <category xml:id="pos.relativeParticle"><catDesc xml:lang="en"><term>relativeParticle</term></catDesc></category>
+          <category xml:id="pos.relativePronoun"><catDesc xml:lang="en"><term>relativePronoun</term></catDesc></category>
+          <category xml:id="pos.responseParticle"><catDesc xml:lang="en"><term>responseParticle</term></catDesc></category>
+          <category xml:id="pos.unitNoun"><catDesc xml:lang="en"><term>unitNoun</term></catDesc></category>
+          <category xml:id="pos.verb"><catDesc xml:lang="en"><term>verb</term></catDesc></category>
+          <category xml:id="pos.verbalNoun"><catDesc xml:lang="en"><term>verbalNoun</term></catDesc></category>
+          <category xml:id="pos.verbalPhrase"><catDesc xml:lang="en"><term>verbalPhrase</term></catDesc></category>
+          <category xml:id="pos.Particle"><catDesc xml:lang="en"><term>vocativeParticle</term></catDesc></category>
+          
+        </taxonomy>
+        
+        <taxonomy xml:id="valency">
+          <category xml:id="valency.intransitive"><catDesc xml:lang="en"><term>intransitive</term></catDesc></category>                   
+          <category xml:id="valency.transitive"><catDesc xml:lang="en"><term>transitive</term></catDesc></category>                   
         </taxonomy>
         
           <taxonomy xml:id="vt_lex">
