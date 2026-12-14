@@ -297,7 +297,15 @@
           </category>
         </taxonomy>
         
-        <taxonomy xml:id="vt_lex">
+        <taxonomy xml:id="gramTerms">
+          <category xml:id="pos">
+            <catDesc xml:lang="en">
+              <term>noun</term>
+            </catDesc>
+          </category>
+        </taxonomy>
+        
+          <taxonomy xml:id="vt_lex">
           <category xml:id="a_little" corresp="https://vocabs.acdh.oeaw.ac.at/vicav/vt_lex#a_little">
             <catDesc xml:lang="en">a little</catDesc>
           </category>
