@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:svg="http://www.w3.org/2000/svg" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:s="http://purl.oclc.org/dsdl/schematron">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>VICAV generic corpus document ODD</title>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>ACDH-OeAW</publisher>
+                <pubPlace>Vienna</pubPlace>
+                <date>2026</date>
+                <availability status="restricted">
+                    <p>
+                        <ref type="license" target="http://creativecommons.org/licenses/by-nc-sa/3.0/" />
+                    </p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <p>This is an original digital text</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <head>VICAV Corpus ODD</head>
+            <div>
+                <head>Formal Specification</head>
+                <schemaSpec ident="vicav_corpus" start="teiCorpus">
+                    <moduleRef key="header" include="availability category catDesc catRef keywords change classDecl distributor encodingDesc fileDesc funder idno licence listPrefixDef notesStmt prefixDef profileDesc publicationStmt revisionDesc sourceDesc tagsDecl taxonomy teiHeader textClass titleStmt" />
+                    <moduleRef key="core" include="address addrLine author date desc gap head label media name note p ptr publisher pubPlace ref respStmt resp teiCorpus title term" />
+                    <moduleRef key="tei" />
+                    <moduleRef key="tagdocs" include="att code gi" />
+                    <moduleRef key="namesdates" include="affiliation birth forename langKnowledge langKnown listPerson orgName persName person place placeName state surname" />
+                    <moduleRef key="textstructure" include="body div TEI text" />
+                    <moduleRef key="corpus" include="particDesc settingDesc setting" />
+                    <moduleRef key="spoken" include="recording recordingStmt" />
+                    <moduleRef key="linking" include="ab standOff"/>
+                    <elementSpec ident="funder" module="header" mode="change">
+                        <content>
+                            <sequence>
+                                <textNode />
+                                <elementRef key="orgName"/>
+                                <textNode />
+                                <elementRef key="idno"/>
+                            </sequence>
+                        </content>
+                        <constraintSpec ident="funderIdnoType" scheme="schematron">
+                            <desc>Restricts idno type within funder</desc>
+                            <constraint>
+                                <s:rule context="tei:funder/tei:idno">
+                                    <s:assert test="@type='projectNumber'">
+                                        Only the type "projectNumber"
+                                        is permitted for idno inside funder
+                                    </s:assert>
+                                </s:rule>
+                            </constraint>
+                        </constraintSpec>
+                    </elementSpec>
+                    <elementSpec ident="publicationStmt" module="header" mode="change">
+                        <content>
+                            <sequence>
+                                <elementRef key="publisher" minOccurs="1" maxOccurs="unbounded" />
+                                <elementRef key="distributor" minOccurs="0" maxOccurs="unbounded" />
+                                <elementRef key="date"/>
+                                <elementRef key="pubPlace"/>
+                                <elementRef key="address" minOccurs="0" maxOccurs="1" />
+                                <elementRef key="availability"/>
+                                <elementRef key="idno"/>
+                            </sequence>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="availability" module="header" mode="change">
+                        <content>
+                            <elementRef key="licence"/>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="encodingDesc" module="header" mode="change">
+                        <content>
+                            <sequence>
+                                <elementRef key="classDecl" minOccurs="0" maxOccurs="1"/>
+                                <elementRef key="listPrefixDef"/>
+                            </sequence>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="taxonomy" module="header" mode="change">
+                        <content>
+                            <elementRef key="category" minOccurs="1" maxOccurs="unbounded"/>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="category" module="header" mode="change">
+                        <content>
+                            <elementRef key="catDesc"/>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="profileDesc" module="header" mode="change">
+                        <content>
+                            <alternate>
+                                <elementRef key="particDesc"/>
+                                <sequence>
+                                    <elementRef key="particDesc"/>
+                                    <elementRef key="settingDesc"/>
+                                    <elementRef key="textClass"/>
+                                </sequence>
+                            </alternate>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="particDesc" module="corpus" mode="change">
+                        <content>
+                            <elementRef key="listPerson"/>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="listPerson" module="namesdates" mode="change">
+                        <content>
+                            <sequence>
+                                <elementRef key="head"/>
+                                <elementRef key="person" minOccurs="1" maxOccurs="unbounded" />
+                            </sequence>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="person" module="namesdates" mode="change">
+                        <content>
+                            <alternate>
+                                <elementRef key="idno"/>
+                                <!-- maybe remove this sequence when team list will be saved externally -->
+                                <sequence>
+                                    <elementRef key="persName"/>
+                                    <elementRef key="state"/>
+                                    <elementRef key="idno"/>
+                                    <elementRef key="affiliation"/>
+                                    <elementRef key="note"/> <!-- remove ? -->
+                                </sequence>
+                                <sequence>
+                                    <elementRef key="idno"/>
+                                    <elementRef key="birth" minOccurs="0" maxOccurs="1"/>
+                                    <elementRef key="langKnowledge"/>
+                                    <elementRef key="ptr" minOccurs="0" maxOccurs="unbounded"/>
+                                </sequence>
+                            </alternate>
+                        </content>
+                        <constraintSpec ident="person-document-level" scheme="schematron">
+                            <constraint>
+                                <s:rule context="tei:person[@sameAs]">
+                                    <s:let name="person-ref" value="@sameAs" />
+                                    <s:let name="prefix" value="substring-before($person-ref, ':')" />
+                                    <s:let name="person-id" value="substring-after($person-ref, ':')" />
+                                    <s:let name="prefixDef" value="/tei:teiCorpus/tei:teiHeader/tei:encodingDesc//tei:prefixDef[@ident = $prefix]" />
+                                    <s:let name="replacementPattern" value="$prefixDef/@replacementPattern" />
+                                    <s:let name="resolvedTarget" value="replace($replacementPattern, '\$1', $person-id)" />
+                                    <s:let name="targetExists" value="doc-available(resolve-uri($resolvedTarget, base-uri($person-ref)))" />
+                                    <s:let name="age-taxonomy-uri" value="'https://raw.githubusercontent.com/acdh-oeaw/vicav-library/main/vicav_ageGroups.xml'" />
+                                    <s:let name="age-taxonomy" value="if (doc-available($age-taxonomy-uri)) then doc($age-taxonomy-uri)//tei:taxonomy[@xml:id = 'agegroups.vicav'][1] else ()" />
+                                    <s:let name="age-valid-values" value="for $cat in $age-taxonomy//tei:category[@n] return normalize-space($cat/@n)" />
+                                    <s:assert test="$targetExists">
+                                        Person "
+                                        <s:value-of select="$person-id" />
+                                        " not found in corpus document.
+                                    </s:assert>
+                                    <s:assert test="normalize-space(@age) != ''">
+                                        @age must be provided and non-empty on the local person.
+                                    </s:assert>
+                                    <s:assert test="exists($age-taxonomy)">
+                                        The default ageGroup taxonomy at '
+                                        <s:value-of select="$age-taxonomy-uri" />
+                                        ' could not be loaded.
+                                    </s:assert>
+                                    <s:assert test="@age = $age-valid-values">
+                                        @age value '
+                                        <s:value-of select="@age" />
+                                        ' is not a valid ageGroup value.
+                                    </s:assert>
+                                </s:rule>
+                                <!-- better to check the age in the corpusText.odd -->
+                            </constraint>
+                        </constraintSpec>
+                    </elementSpec>
+                    <elementSpec ident="langKnowledge" module="namesdates" mode="change">
+                        <content>
+                            <elementRef key="langKnown" minOccurs="1" maxOccurs="unbounded" />
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="textClass" module="header" mode="change">
+                        <content>
+                            <sequence>
+                                <elementRef key="catRef" minOccurs="1" maxOccurs="unbounded" />
+                                <elementRef key="keywords" minOccurs="0" maxOccurs="unbounded" />
+                            </sequence>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="revisionDesc" module="header" mode="change">
+                        <content>
+                            <elementRef key="change"/>
+                        </content>
+                        <attList>
+                            <attDef ident="status" mode="replace" usage="req">
+                                <valList type="closed">
+                                    <valItem ident="generated">
+                                        <desc>
+                                            status automatically generated by elan2tei conversion workflow
+                                        </desc>
+                                    </valItem>
+                                    <valItem ident="draft">
+                                        <desc>
+                                            after changes have been made manually
+                                        </desc>
+                                    </valItem>
+                                    <valItem ident="done">
+                                        <desc>finished with manual annotaion, from here on validation with odd makes sense</desc>
+                                    </valItem>
+                                    <valItem ident="checked">
+                                        <desc>TODO description missing</desc>
+                                    </valItem>
+                                    <valItem ident="published">
+                                        <desc>when checked and validated</desc>
+                                    </valItem>
+                                </valList>
+                            </attDef>
+                        </attList>
+                    </elementSpec>
+                    <elementSpec ident="sourceDesc" module="header" mode="change">
+                        <content>
+                            <alternate minOccurs="1" maxOccurs="1">
+                                <elementRef key="p"/>
+                                <sequence>
+                                    <elementRef key="recordingStmt"/>
+                                    <elementRef key="biblStruct" minOccurs="0" maxOccurs="1" />
+                                </sequence>
+                            </alternate>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="settingDesc" module="corpus" mode="change">
+                        <content>
+                            <elementRef key="setting" minOccurs="1" maxOccurs="1" />
+                        </content>
+                        <attList>
+                            <attDef ident="corresp" mode="change" usage="opt" />
+                        </attList>
+                    </elementSpec>
+                    <elementSpec ident="setting" module="corpus" mode="change">
+                        <content>
+                            <alternate>
+                                <elementRef key="placeName" />
+                                <elementRef key="p" />
+                            </alternate>
+                        </content>
+                    </elementSpec>
+                    <elementSpec ident="placeName" module="namesdates" mode="change">
+                        <constraintSpec ident="placeName-ref" scheme="schematron">
+                            <constraint>
+                                <s:rule context="tei:placeName[@sameAs]">
+                                    <s:let name="place-ref" value="@sameAs" />
+                                    <s:let name="prefix" value="substring-before($place-ref, ':')" />
+                                    <s:let name="place-id" value="substring-after($place-ref, ':')" />
+                                    <s:let name="prefixDef" value="/tei:teiCorpus/tei:teiHeader/tei:encodingDesc//tei:prefixDef[@ident = $prefix]" />
+                                    <s:let name="replacementPattern" value="$prefixDef/@replacementPattern" />
+                                    <s:let name="resolvedTarget" value="replace($replacementPattern, '\$1', $place-id)" />
+                                    <s:let name="targetExists" value="doc-available(resolve-uri($resolvedTarget, base-uri($place-ref)))" />
+
+                                    <s:assert test="$targetExists">
+                                        <s:value-of select="$resolvedTarget"/><s:value-of select="$targetExists"/>
+                                        Ref target "<s:value-of select="$place-ref"/>" could not be resolved,
+                                        no entry with ID "<s:value-of select="$place-id"/>".
+                                    </s:assert>
+                                </s:rule>
+                            </constraint>
+                        </constraintSpec>
+                        <attList>
+                            <attDef ident="sameAs" mode="change" usage="req" />
+                        </attList>
+                    </elementSpec>
+                </schemaSpec>
+            </div>
+        </body>
+    </text>
+</TEI>

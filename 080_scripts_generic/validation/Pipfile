@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+requests = "*"
+nbconvert = "*"
+pandas = "*"
+lxml = "*"
+saxonche = "12.9.*"
+
+
+[dev-packages]
+jupyterlab = "*"
+
+[requires]
+python_version = "3.12"
