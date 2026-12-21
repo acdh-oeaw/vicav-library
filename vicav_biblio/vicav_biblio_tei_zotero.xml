@@ -8,7 +8,7 @@
         <p>unpublished</p>
       </publicationStmt>
       <sourceDesc>
-        <p>Generated from Zotero database by fetch_generated_tei_and_process.ipynb on 2026-10-27 10:13:36</p>
+        <p>Generated from Zotero database by fetch_generated_tei_and_process.ipynb on 2026-12-18 12:05:23</p>
       </sourceDesc>
     </fileDesc>
     <encodingDesc>
@@ -1256,7 +1256,7 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
             <title level="a">Morphosyntactic Structures of Fish Names in Tunisian Arabic: a Case Study</title>
             <author>
               <forename>Alessia</forename>
-              <surname>D'accardio Berlinguer</surname>
+              <surname>D'Accardio Berlinguer</surname>
             </author>
           </analytic>
           <monogr>
@@ -1267,6 +1267,9 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
               <date>2022</date>
             </imprint>
           </monogr>
+          <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
+          <ref target="geo:tunisia" type="subject" subtype="geographic">Tunisia</ref>
+          <ref target="vt:lexicon" type="subject" subtype="concept">lexicon</ref>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="DAnna_2017_4912" corresp="http://zotero.org/groups/2165756/items/8FIF6CWV" n="D_Anna2017c">
           <analytic>
@@ -1601,82 +1604,6 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
           <ref target="vt:ethnography" type="subject" subtype="concept">ethnography</ref>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
         </biblStruct>
-        <biblStruct type="journalArticle" xml:id="DeJong_1996_3468" corresp="http://zotero.org/groups/2165756/items/L7HN6K7L" n="De_Jong1996a">
-          <analytic>
-            <title level="a">More Material on Fayyūmi Arabic (part I)</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="j">Zeitschrift für Arabische Linguistik</title>
-            <idno type="ISSN">0170026X</idno>
-            <imprint>
-              <biblScope unit="issue">31</biblScope>
-              <biblScope unit="page">57-92</biblScope>
-              <date>1996</date>
-              <note type="url">http://www.jstor.org.uaccess.univie.ac.at/stable/43525664</note>
-            </imprint>
-          </monogr>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:faiyum" type="subject" subtype="geographic">Fayyum</ref>
-          <ref target="vt:egypt_sudan" type="subject" subtype="concept">Egypt-Sudan</ref>
-          <ref target="vt:conversation_dialogue" type="subject" subtype="concept">conversation/dialogue</ref>
-          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
-        </biblStruct>
-        <biblStruct type="journalArticle" xml:id="DeJong_1996_3788" corresp="http://zotero.org/groups/2165756/items/WWURN579" n="De_Jong1996b">
-          <analytic>
-            <title level="a">More Material on Fayyūmi Arabic (part II)</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="j">Zeitschrift für Arabische Linguistik</title>
-            <idno type="ISSN">0170026X</idno>
-            <imprint>
-              <biblScope unit="issue">32</biblScope>
-              <biblScope unit="page">57-88</biblScope>
-              <date>1996</date>
-              <note type="url">http://www.jstor.org.uaccess.univie.ac.at/stable/43525670</note>
-            </imprint>
-          </monogr>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:faiyum" type="subject" subtype="geographic">Fayyum</ref>
-          <ref target="vt:egypt_sudan" type="subject" subtype="concept">Egypt-Sudan</ref>
-          <ref target="vt:conversation_dialogue" type="subject" subtype="concept">conversation/dialogue</ref>
-          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="DeJong_2015_9148" corresp="http://zotero.org/groups/2165756/items/N2NCTC8C" n="De_Jong2015">
-          <analytic>
-            <title level="a">Texts in the Bedouin dialects of the Awlād Saʿīd and the Tayāha of Sinai</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Arabic and Semitic Linguistics Contextualized: A Festschrift for Jan Retsö</title>
-            <editor>
-              <forename>Lutz</forename>
-              <surname>Edzard</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Wiesbaden</pubPlace>
-              <biblScope unit="page">61-83</biblScope>
-              <publisher>Harrassowitz</publisher>
-              <date>2015</date>
-            </imprint>
-          </monogr>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:egypt_sudan" type="subject" subtype="concept">Egypt-Sudan</ref>
-          <ref target="vt:conversation_dialogue" type="subject" subtype="concept">conversation/dialogue</ref>
-          <ref target="vt:languageofatribe" type="subject" subtype="concept">language of a tribe</ref>
-          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
-        </biblStruct>
         <biblStruct type="book" xml:id="DeSimone_1979_3396" corresp="http://zotero.org/groups/2165756/items/HHGKSCQ8" n="De_Simone1979">
           <monogr>
             <title level="m">Spoglio antroponomico della giaride (ǧarāʾid) arabo-greche nei Diplomi editi da Salvatore Cusa</title>
@@ -1714,19 +1641,23 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
         </biblStruct>
         <biblStruct type="book" xml:id="Diez_2026_8302" corresp="http://zotero.org/groups/2165756/items/7JB4ZVXN" n="Iriarte_Díez2026">
           <monogr>
-            <title level="m">Transforming traditions: Dialect contact and sociolinguistic variation in the Arabic of Arab al-Maslakh in the migration hub of Karantina (Beirut)</title>
+            <title level="m">The histories we speak: Social practice, dialect contact, and linguistic variation and change among Arab al-Maslakh in Karantina (Beirut)</title>
             <author>
               <forename>Ana</forename>
               <surname>Iriarte Díez</surname>
             </author>
             <imprint>
-              <publisher>John Benjamins Publishing Company</publisher>
+              <publisher>John Benjamins</publisher>
               <date>2027</date>
             </imprint>
           </monogr>
           <ref target="geo:beirut" type="subject" subtype="geographic">Beirut</ref>
           <ref target="geo:lebanon" type="subject" subtype="geographic">Lebanon</ref>
           <ref target="geo:levant" type="subject" subtype="geographic">Levant</ref>
+          <ref target="vt:sociolinguistics" type="subject" subtype="concept">sociolinguistics</ref>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="Diez_Prochazka_2028_6758" corresp="http://zotero.org/groups/2165756/items/PQ9MSXMF" n="Iriarte_Díez2027">
           <analytic>
@@ -3170,7 +3101,7 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
             </author>
           </analytic>
           <monogr>
-            <title level="m">Tunisian and Libyan Arabic Dialects : Common Trends - Recent Developments - Diachronic Aspects</title>
+            <title level="m">Tunisian and Libyan Arabic Dialects: Common Trends - Recent Developments - Diachronic Aspects</title>
             <editor>
               <forename>Veronika</forename>
               <surname>Ritt-Benmimoun</surname>
@@ -3699,6 +3630,12 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
               <date>2026</date>
             </imprint>
           </monogr>
+          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
+          <ref target="vt:comparativestudies" type="subject" subtype="concept">comparative studies</ref>
+          <ref target="vt:phonology" type="subject" subtype="concept">phonology</ref>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="Iriarte_Prochazka_2027_0987" corresp="http://zotero.org/groups/2165756/items/2MCI2LLZ" n="Iriarte_Díez2027b">
           <analytic>
@@ -3974,8 +3911,7 @@ Two major theoretical issues are also addressed: the notion of "abstractness," a
             </imprint>
           </monogr>
           <ref target="geo:hadramaut" type="subject" subtype="geographic">Hadramaut</ref>
-          <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
-          <ref target="geo:sicily" type="subject" subtype="geographic">Sicily</ref>
+          <ref target="geo:yemen" type="subject" subtype="geographic">Yemen</ref>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
           <note type="dataCollection">
@@ -5285,6 +5221,45 @@ variation based on the speaker’s age,gender and origin. Moreover, comparative 
             </imprint>
           </monogr>
         </biblStruct>
+        <biblStruct type="dataset" xml:id="Prochazka2027" corresp="http://zotero.org/groups/2165756/items/2HVPBABN" n="Prochazka2027">
+          <monogr>
+            <title level="m">Shawi Corpus</title>
+            <author>
+              <forename>Stephan</forename>
+              <surname>Prochazka</surname>
+            </author>
+            <author>
+              <forename>Karlheinz</forename>
+              <surname>Mörth</surname>
+            </author>
+            <respStmt>
+              <resp>contributor</resp>
+              <persName>
+                <forename>Aozan</forename>
+                <surname>Hussein</surname>
+              </persName>
+            </respStmt>
+            <respStmt>
+              <resp>contributor</resp>
+              <persName>
+                <forename>Miriam</forename>
+                <surname>Al Tawil</surname>
+              </persName>
+            </respStmt>
+            <respStmt>
+              <resp>contributor</resp>
+              <persName>
+                <forename>Michaela</forename>
+                <surname>Rausch-Supola</surname>
+              </persName>
+            </respStmt>
+            <edition>1.0</edition>
+            <imprint>
+              <date>2027</date>
+              <note type="url">https://shawi.acdh.oewa.ac.at</note>
+            </imprint>
+          </monogr>
+        </biblStruct>
         <biblStruct type="presentation" xml:id="Prochazka_2022_0987" corresp="http://zotero.org/groups/2165756/items/SECC88YG" n="Procházka2022a">
           <monogr>
             <meeting>
@@ -5463,7 +5438,7 @@ variation based on the speaker’s age,gender and origin. Moreover, comparative 
               <date>10.-11.07.2025</date>
               <placeName>University of Bayreuth</placeName>
             </meeting>
-            <title level="m">The emergence of the šāwi and (rural) gilit dialect areas in the light of historical sociolinguistics.</title>
+            <title level="m">The emergence of the šāwi and (rural) gilit dialect areas in the light of historical sociolinguistics</title>
             <respStmt>
               <resp>presenter</resp>
               <persName>
@@ -7225,20 +7200,23 @@ Keywords: Dialect levelling, Tunisian Arabic dialects, Bedouin-type dialects</no
             </author>
           </analytic>
           <monogr>
-            <title level="m">Shifting perspectives on tribes in the MENA region: Insights from social anthropology, history and Arabic linguistics.</title>
+            <title level="m">Interdisciplinary perspectives on 'tribe' in the Middle East and North Africa</title>
             <editor>
               <forename>Laura</forename>
               <surname>Stocker</surname>
             </editor>
             <imprint>
               <publisher>De Gruyter</publisher>
-              <date>2026</date>
+              <date>2027</date>
             </imprint>
           </monogr>
           <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
           <ref target="geo:sudan" type="subject" subtype="geographic">Sudan</ref>
           <ref target="vt:historicaldialectology" type="subject" subtype="concept">historical dialectology</ref>
           <ref target="vt:phonology" type="subject" subtype="concept">phonology</ref>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
         </biblStruct>
         <biblStruct type="bookSection" xml:id="Zawrotna_2016_7628" corresp="http://zotero.org/groups/2165756/items/WXCZXF7U" n="Zawrotna2016">
           <analytic>
@@ -13135,9 +13113,6 @@ Keywords: dialect levelling; gender and dialect; language attitudes; Tunisian Ar
               <date>2018</date>
             </imprint>
           </monogr>
-          <note>
-            <p>Dialect integration : a new frontier for Arabic -- Dialect integration in the Arabic foreign language curriculum : vision, rationale, and models / Mahmoud al-Batal -- To separate or to integrate, that is the question : the Cornell Arabic program model / Munther Younes -- Lessons learned and empirical data from twenty-five years of using an integrated approach / Kirk Belnap -- Preparing Arabic teachers for integration : the Edinburgh model / Jonathan Featherstone -- Preparing students for the future : integrating dialect and standard into the Arabic foreign language classroom / Lizz Huntley -- Curricular models and approaches to integration -- A digitally assisted model of integration of standard and colloquial Arabic based on the common European framework / Manuela E. B. Giolfo and Federico Salvaggio -- Developing a genre-based curriculum to teach Arabic diglossia / Emma Trentman -- An integrated Moroccan/modern standard Arabic curriculum for first-year learners / Mike Turner -- Arabic diglossic speaking without mixing : practices and outcomes from a beginning level / Sonia Shiri and Charles Joukhadar -- Integration and skill development -- Integrating colloquial Arabic into the arabic L2 curriculum : an analysis of learner speech / Lama Nassif -- Diverse speaker output in the integrated classroom : trends and interpretation / Thomas Leddy-Cecere -- Effects of integrated Arabic on written language skills at West Point : a longitudinal study / Greg Ebner and Jeff Watson -- Learners' and teachers' voices and perspectives -- Integrating colloquial Arabic in the classroom : a study of students' and teachers' attitudes and effects / Martin Isleem -- Dialect integration : students' perspectives within an integrated program / Mahmoud al-Batal and Christian Glakas -- Integration and students' perspectives in a multi-dialect environment / Mai Zaki &amp;amp; Jeremey Palmer -- Teachers' voices : analysis of teachers' speech and teachers' perspectives in integrated Arabic classrooms / Caroline Najour</p>
-          </note>
           <ref target="vt:arabicasasecondlanguage" type="subject" subtype="concept">Arabic as a second language</ref>
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
           <note type="abstract">Arabic is a diglossic language: What is written is different from what is spoken. For decades, students have learned written Arabic first and then spoken but this does not reflect the sociolinguistic reality of the language nor does it give students what they need to communicate. Teachers of Arabic have struggled to teach communicative skills. With the introduction of Al-Kitaab Third Edition, this method had to be established. Though there has been much discussion about "integrating Arabic," little research or evidence has been presented about it. In this volume, Al-Batal gathers scholars who are using this method with success to present research that the method works. They will address curricular models, students' measured outcomes (with copious examples), and attitudes of students and teachers (which often change) using this methodology. Contributors are a mix of well-known and young scholars, bringing fresh voices into this discussion and making this method more established and less "experimental." Additional data will be provided on the GU Press website. Data include, tables/figures, audio, and video recordings of students showing the proposed method and outcomes from the method discussed. References to these resources will be made in the book</note>
@@ -20252,6 +20227,26 @@ Keywords: dialect levelling; gender and dialect; language attitudes; Tunisian Ar
             <date type="dataCollection" cert="low" notBefore-iso="2010-01-01" notAfter-iso="2019-12-31">2010s</date>
           </note>
         </biblStruct>
+        <biblStruct type="book" xml:id="barmoshe_2024_9262" corresp="http://zotero.org/groups/2165756/items/RKSEALEA" n="Bar-Moshe2024b">
+          <monogr>
+            <title level="m">The Jewish Arabic dialect of ˁĀna: Grammatical sketch and texts</title>
+            <author>
+              <forename>Assaf</forename>
+              <surname>Bar-Moshe</surname>
+            </author>
+            <imprint>
+              <pubPlace>Wiesbaden</pubPlace>
+              <publisher>Harrassowitz</publisher>
+              <date>2024</date>
+            </imprint>
+          </monogr>
+          <series>
+            <title level="s">Semitica Viva</title>
+            <biblScope unit="volume">65</biblScope>
+          </series>
+          <ref target="geo:iraq" type="subject" subtype="geographic">Iraq</ref>
+          <ref target="geo:mesopotamia" type="subject" subtype="geographic">Mesopotamia</ref>
+        </biblStruct>
         <biblStruct type="journalArticle" xml:id="barmoshe_2025_9473" corresp="http://zotero.org/groups/2165756/items/NACUIDIC" n="Bar-Moshe2025">
           <analytic>
             <title level="a">The case of the Jewish dialect of Nusaybin/Qamishli</title>
@@ -20272,6 +20267,27 @@ Keywords: dialect levelling; gender and dialect; language attitudes; Tunisian Ar
           <ref target="geo:mesopotamia" type="subject" subtype="geographic">Mesopotamia</ref>
           <ref target="geo:turkey" type="subject" subtype="geographic">Turkey</ref>
           <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
+        </biblStruct>
+        <biblStruct type="journalArticle" xml:id="barmoshe_2026_8262" corresp="http://zotero.org/groups/2165756/items/TSPC3E3Z" n="Bar-Moshe2026">
+          <analytic>
+            <title level="a">Tracing the diachronic development of third-person pronominal suffixes in Northern and Tigris qəltu dialects through allomorphy</title>
+            <author>
+              <forename>Assaf</forename>
+              <surname>Bar-Moshe</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="j">Zeitschrift der Deutschen Morgenländischen Gesellschaft</title>
+            <imprint>
+              <biblScope unit="volume">176</biblScope>
+              <biblScope unit="issue">2</biblScope>
+              <biblScope unit="page">309-322</biblScope>
+              <date>2026</date>
+            </imprint>
+          </monogr>
+          <ref target="geo:iraq" type="subject" subtype="geographic">Iraq</ref>
+          <ref target="geo:mesopotamia" type="subject" subtype="geographic">Mesopotamia</ref>
+          <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
         </biblStruct>
         <biblStruct type="thesis" xml:id="barontini_2005_4470" corresp="http://zotero.org/groups/2165756/items/P73UHFSB" n="Barontini2005">
           <monogr>
@@ -30273,11 +30289,9 @@ North Africa and classify them according to their origin (the denotative meaning
               <date>2006</date>
             </imprint>
           </monogr>
-          <ref target="geo:adana" type="subject" subtype="geographic">Adana</ref>
-          <ref target="geo:cilicia" type="subject" subtype="geographic">Cilicia</ref>
+          <ref target="geo:kormakitis" type="subject" subtype="geographic">Kormakitis</ref>
+          <ref target="geo:cyprus" type="subject" subtype="geographic">Cyprus</ref>
           <ref target="geo:levant" type="subject" subtype="geographic">Levant</ref>
-          <ref target="geo:turkey" type="subject" subtype="geographic">Turkey</ref>
-          <ref target="geo:cukurova" type="subject" subtype="geographic">Çukurova</ref>
           <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
           <note type="dataCollection">
             <date type="dataCollection" cert="low" notAfter-iso="1999-12-31">before2000</date>
@@ -43930,6 +43944,82 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
           <ref target="vt:diachronicperspective" type="subject" subtype="concept">diachronic perspective</ref>
           <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
         </biblStruct>
+        <biblStruct type="journalArticle" xml:id="de_Jong_1996_3468" corresp="http://zotero.org/groups/2165756/items/L7HN6K7L" n="De_Jong1996a">
+          <analytic>
+            <title level="a">More Material on Fayyūmi Arabic (part I)</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="j">Zeitschrift für Arabische Linguistik</title>
+            <idno type="ISSN">0170026X</idno>
+            <imprint>
+              <biblScope unit="issue">31</biblScope>
+              <biblScope unit="page">57-92</biblScope>
+              <date>1996</date>
+              <note type="url">http://www.jstor.org.uaccess.univie.ac.at/stable/43525664</note>
+            </imprint>
+          </monogr>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:faiyum" type="subject" subtype="geographic">Fayyum</ref>
+          <ref target="vt:egypt_sudan" type="subject" subtype="concept">Egypt-Sudan</ref>
+          <ref target="vt:conversation_dialogue" type="subject" subtype="concept">conversation/dialogue</ref>
+          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
+        </biblStruct>
+        <biblStruct type="journalArticle" xml:id="de_Jong_1996_3788" corresp="http://zotero.org/groups/2165756/items/WWURN579" n="De_Jong1996b">
+          <analytic>
+            <title level="a">More Material on Fayyūmi Arabic (part II)</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="j">Zeitschrift für Arabische Linguistik</title>
+            <idno type="ISSN">0170026X</idno>
+            <imprint>
+              <biblScope unit="issue">32</biblScope>
+              <biblScope unit="page">57-88</biblScope>
+              <date>1996</date>
+              <note type="url">http://www.jstor.org.uaccess.univie.ac.at/stable/43525670</note>
+            </imprint>
+          </monogr>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:faiyum" type="subject" subtype="geographic">Fayyum</ref>
+          <ref target="vt:egypt_sudan" type="subject" subtype="concept">Egypt-Sudan</ref>
+          <ref target="vt:conversation_dialogue" type="subject" subtype="concept">conversation/dialogue</ref>
+          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_Jong_2015_9148" corresp="http://zotero.org/groups/2165756/items/N2NCTC8C" n="De_Jong2015">
+          <analytic>
+            <title level="a">Texts in the Bedouin dialects of the Awlād Saʿīd and the Tayāha of Sinai</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Arabic and Semitic Linguistics Contextualized: A Festschrift for Jan Retsö</title>
+            <editor>
+              <forename>Lutz</forename>
+              <surname>Edzard</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Wiesbaden</pubPlace>
+              <biblScope unit="page">61-83</biblScope>
+              <publisher>Harrassowitz</publisher>
+              <date>2015</date>
+            </imprint>
+          </monogr>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:egypt_sudan" type="subject" subtype="concept">Egypt-Sudan</ref>
+          <ref target="vt:conversation_dialogue" type="subject" subtype="concept">conversation/dialogue</ref>
+          <ref target="vt:languageofatribe" type="subject" subtype="concept">language of a tribe</ref>
+          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
+        </biblStruct>
         <biblStruct type="bookSection" xml:id="de_blasio_2008_0000" corresp="http://zotero.org/groups/2165756/items/KJ4IQ8DH" n="De_Blasio2008">
           <analytic>
             <title level="a">Bala mazḥ - scherzo a parte. L'umorismo nel Bilad aš-Šām</title>
@@ -44028,6 +44118,141 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
           <ref target="vt:phraseology" type="subject" subtype="concept">phraseology</ref>
           <ref target="vt:proverbs" type="subject" subtype="concept">proverbs</ref>
         </biblStruct>
+        <biblStruct type="journalArticle" xml:id="de_jong_1996_0001" corresp="http://zotero.org/groups/2165756/items/WRZRBD9P" n="De_Jong1996c">
+          <analytic>
+            <title level="a">Examples of levelling and counterreactions in the dialects of bedouin tribes in northwestern Sinai</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="j">Egypte / Monde Arabe</title>
+            <imprint>
+              <biblScope unit="volume">27-28</biblScope>
+              <biblScope unit="page">355-382</biblScope>
+              <date>1996</date>
+            </imprint>
+          </monogr>
+          <note/>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
+          <ref target="vt:sociolinguistics" type="subject" subtype="concept">sociolinguistics</ref>
+        </biblStruct>
+        <biblStruct type="book" xml:id="de_jong_2000_0001" corresp="http://zotero.org/groups/2165756/items/PD29QE7T" n="De_Jong2000b">
+          <monogr>
+            <title level="m">A grammar of the Bedouin dialects of the northern Sinai littoral: bridging the linguistic gap between the eastern and western Arab world</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+            <imprint>
+              <pubPlace>Leiden</pubPlace>
+              <publisher>Brill</publisher>
+              <date>2000</date>
+            </imprint>
+          </monogr>
+          <note/>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
+          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
+          <note type="dataCollection">
+            <date type="dataCollection" cert="high" notBefore-iso="1990-01-01" notAfter-iso="1999-12-31">1990s</date>
+          </note>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_jong_2004_0000" corresp="http://zotero.org/groups/2165756/items/FC2GGDVL" n="De_Jong2004">
+          <analytic>
+            <title level="a">Characteristics of bedouin dialects in southern Sinai: preliminary observations</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Approaches to Arabic Dialects. A Collection of Articles presented to Manfred Woidich on the Occasion of his Sixtieth Birthday</title>
+            <editor>
+              <forename>Martine</forename>
+              <surname>Haak</surname>
+            </editor>
+            <editor>
+              <forename>Rudolf de</forename>
+              <surname>Jong</surname>
+            </editor>
+            <editor>
+              <forename>Kees</forename>
+              <surname>Versteegh</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Leiden</pubPlace>
+              <biblScope unit="page">151-175</biblScope>
+              <publisher>Brill</publisher>
+              <date>2004</date>
+            </imprint>
+          </monogr>
+          <note/>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
+        </biblStruct>
+        <biblStruct type="encyclopediaArticle" xml:id="de_jong_2006_1326" corresp="http://zotero.org/groups/2165756/items/TA7SXK9S" n="Jong2006">
+          <analytic>
+            <title level="a">Bukaṛa -syndrome</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>de Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Encyclopedia of Arabic Language and Linguistics</title>
+            <imprint>
+              <pubPlace>Leiden</pubPlace>
+              <biblScope unit="volume">1</biblScope>
+              <biblScope unit="page">320-322</biblScope>
+              <publisher>Brill</publisher>
+              <date>2006</date>
+            </imprint>
+          </monogr>
+          <ref target="vt:arabworldgeneral" type="subject" subtype="concept">Arab World general</ref>
+          <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
+          <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
+          <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
+          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_jong_2007_0000" corresp="http://zotero.org/groups/2165756/items/6MYWQIJT" n="De_Jong2007b">
+          <analytic>
+            <title level="a">Notes on the dialects of the ʿLēgāt and Ḥamāḏah of southern Sinai</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Approaches to Arabic linguistics: presented to Kees Versteegh on the occasion of his sixtieth birthday</title>
+            <editor>
+              <forename>Everhard</forename>
+              <surname>Ditters</surname>
+            </editor>
+            <editor>
+              <forename>Harald</forename>
+              <surname>Motzki</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Leiden</pubPlace>
+              <biblScope unit="page">565-593</biblScope>
+              <publisher>Brill</publisher>
+              <date>2007</date>
+            </imprint>
+          </monogr>
+          <note/>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
+        </biblStruct>
         <biblStruct type="encyclopediaArticle" xml:id="de_jong_2007_3109" corresp="http://zotero.org/groups/2165756/items/6AQ88S5S" n="De_Jong2007a">
           <analytic>
             <title level="a">Gahawa-Syndrome</title>
@@ -44050,6 +44275,36 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
               <date>2007</date>
             </imprint>
           </monogr>
+        </biblStruct>
+        <biblStruct type="book" xml:id="de_jong_2011_8794" corresp="http://zotero.org/groups/2165756/items/X5NBLJ5D" n="Jong2011">
+          <monogr>
+            <title level="m">A Grammar of the Bedouin Dialects of central and southern Sinai</title>
+            <idno type="ISBN">978-90-04-20101-9</idno>
+            <idno type="callNumber">PJ6799.S56 J65 2011</idno>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+            <imprint>
+              <pubPlace>Leiden : Boston</pubPlace>
+              <publisher>Brill</publisher>
+              <date>2011</date>
+            </imprint>
+          </monogr>
+          <series>
+            <title level="s">Handbuch der Orientalistik. Erste Abteilung, der Nahe und Mittlere Osten, 0169-9423</title>
+            <biblScope unit="volume">101 Bd. = Handbook of Oriental studies. The Near and Middle East</biblScope>
+          </series>
+          <note type="tags">
+            <note type="tag">Bedouins</note>
+            <note type="tag">Dialects</note>
+            <note type="tag">Egypt Sinai</note>
+            <note type="tag">Languages</note>
+            <note type="tag">Social aspects</note>
+          </note>
+          <note type="dataCollection">
+            <date type="dataCollection" cert="high" notBefore-iso="2000-01-01" notAfter-iso="2009-12-31">2000s</date>
+          </note>
         </biblStruct>
         <biblStruct type="bookSection" xml:id="de_jong_2013_1762" corresp="http://zotero.org/groups/2165756/items/4VNNE9FY" n="de_Jong2013a">
           <analytic>
@@ -44397,6 +44652,122 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
           </series>
           <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
           <ref target="vt:semantics" type="subject" subtype="concept">semantics</ref>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_jong_cremona_1995_0000" corresp="http://zotero.org/groups/2165756/items/499R4PGI" n="De_Jong1995">
+          <analytic>
+            <title level="a">Aspects of phonology and morphology of dialects of the Northern Sinai littoral</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Proceedings of the 2nd International Conference of l’Association Internationale pour la Dialectologie Arabe (AIDA): held at Trinity Hall in the University of Cambridge, 10 – 14 September 1995</title>
+            <editor>
+              <forename>Joe</forename>
+              <surname>Cremona</surname>
+            </editor>
+            <editor>
+              <forename>Clive</forename>
+              <surname>Holes</surname>
+            </editor>
+            <editor>
+              <forename>Geoffrey</forename>
+              <surname>Khan</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <biblScope unit="page">105-114</biblScope>
+              <publisher>University Publications Centre</publisher>
+              <date>1995</date>
+            </imprint>
+          </monogr>
+          <note/>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
+          <ref target="vt:phonology" type="subject" subtype="concept">phonology</ref>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_jong_mifsud_2000_0000" corresp="http://zotero.org/groups/2165756/items/LCVIS4X2" n="De_Jong2000a">
+          <analytic>
+            <title level="a">Dwēġriy Arabic, a Neğdi dialect spoken in Northwestern territory</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Proceedings of the Third International Conference of AÏDA: Association Internationale de Dialectologie Arabe: held at Malta, 29 March – 2 April 1998</title>
+            <idno type="ISBN">99932-0-044-1</idno>
+            <editor>
+              <forename>Manwel</forename>
+              <surname>Mifsud</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Malta</pubPlace>
+              <biblScope unit="page">3-8</biblScope>
+              <date>2000</date>
+            </imprint>
+          </monogr>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:saudi_arabia" type="subject" subtype="geographic">Saudi Arabia</ref>
+          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_jong_youssi_2002_0000" corresp="http://zotero.org/groups/2165756/items/HPW684S7" n="De_Jong2002">
+          <analytic>
+            <title level="a">Notes on the dialect of the ‘Abābda of south eastern Egypt</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Aspects of the dialects of Arabic today: Proceedings of the 4th Conference of the International Arabic Dialectology Association (AIDA), Marrakesh, April 1-4, 2000. In honour of Professor David Cohen</title>
+            <idno type="ISBN">9954-0-2720-3</idno>
+            <editor>
+              <forename>Abderrahim</forename>
+              <surname>Youssi</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Rabat</pubPlace>
+              <biblScope unit="page">32-42</biblScope>
+              <publisher>Amapatril</publisher>
+              <date>2002</date>
+            </imprint>
+          </monogr>
+          <ref target="geo:ras_banas" type="subject" subtype="geographic">Ras Banas</ref>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:egypt_sudan" type="subject" subtype="geographic">Egypt-Sudan</ref>
+          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
+          <ref target="vt:languageofatribe" type="subject" subtype="concept">language of a tribe</ref>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="de_jong_youssi_2006_0000" corresp="http://zotero.org/groups/2165756/items/EAVFN7CG" n="De_Jong2006">
+          <analytic>
+            <title level="a">Aspects of the dialect of the Mzenih of South Sinai</title>
+            <author>
+              <forename>Rudolf</forename>
+              <surname>De Jong</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">L’arabe dialectal : enquêtes, descriptions, interprétations. Actes d’AIDA 6. Travaux Offerts au Professeur Taieb Baccouche. Sous la direction de Salah Mejri (Université de la Manouba / LLI, Université de Paris 13).</title>
+            <idno type="ISBN">9954-0-2720-3</idno>
+            <editor>
+              <forename>Abderrahim</forename>
+              <surname>Youssi</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Tunis</pubPlace>
+              <biblScope unit="page">113-124</biblScope>
+              <publisher>Imprimerie Officielle de la République Tunisienne</publisher>
+              <date>2006</date>
+            </imprint>
+          </monogr>
+          <note/>
+          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
+          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
+          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
         </biblStruct>
         <biblStruct type="bookSection" xml:id="de_murtas_2017_9648" corresp="http://zotero.org/groups/2165756/items/GK344HET" n="De_Murtas2017">
           <analytic>
@@ -45601,6 +45972,54 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
           <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
           <ref target="vt:syntax" type="subject" subtype="concept">syntax</ref>
         </biblStruct>
+        <biblStruct type="presentation" xml:id="djavadova_2023_5242" corresp="http://zotero.org/groups/2165756/items/EY3XGHPZ" n="Djavadova2023b">
+          <monogr>
+            <meeting>
+              <name/>
+              <date>05-10-2023</date>
+              <placeName>Paris</placeName>
+            </meeting>
+            <title level="m">Rural Varities in Morocco. Rural or Bedouin? Aroubi Varities in Morocco</title>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Terlan</forename>
+                <surname>Djavadova</surname>
+              </persName>
+            </respStmt>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <date>2023</date>
+            </imprint>
+          </monogr>
+          <note type="tags">
+            <note type="tag">prs:WIBARAB</note>
+          </note>
+        </biblStruct>
+        <biblStruct type="presentation" xml:id="djavadova_2023_7262" corresp="http://zotero.org/groups/2165756/items/3XGAH6T3" n="Djavadova2023a">
+          <monogr>
+            <meeting>
+              <name>47. Österreichische Linguistiktagung</name>
+              <date>08-12-2023</date>
+              <placeName>Graz</placeName>
+            </meeting>
+            <title level="m">The Dialect of the Zʕir in the Atlantic plains of Morocco: What has changed in the last hundred years?</title>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Terlan</forename>
+                <surname>Djavadova</surname>
+              </persName>
+            </respStmt>
+            <imprint>
+              <pubPlace>Graz</pubPlace>
+              <date>2023</date>
+            </imprint>
+          </monogr>
+          <note type="tags">
+            <note type="tag">prs:WIBARAB</note>
+          </note>
+        </biblStruct>
         <biblStruct type="journalArticle" xml:id="djavadova_2025_2939" corresp="http://zotero.org/groups/2165756/items/5KY3EW3D" n="Djavadova2025">
           <analytic>
             <title level="a">On a peculiar phonological phenomenon in the Arabic dialect of Beni Mesnawi in the Šawiya region of Central Morocco: Fortition of glides</title>
@@ -45627,6 +46046,25 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
             </imprint>
           </monogr>
           <ref target="vt:phonology" type="subject" subtype="concept">phonology</ref>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
+        </biblStruct>
+        <biblStruct type="thesis" xml:id="djavadova_2026_9281" corresp="http://zotero.org/groups/2165756/items/DT7542ND" n="Djavadova2026">
+          <monogr>
+            <title level="m">The grammar of the Bedouin-type dialects of the Zaer and Chaouia in central Morocco</title>
+            <author>
+              <forename>Terlan</forename>
+              <surname>Djavadova</surname>
+            </author>
+            <imprint>
+              <date>2026</date>
+              <note type="thesisType">PhD thesis</note>
+            </imprint>
+          </monogr>
+          <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
+          <ref target="geo:morocco" type="subject" subtype="geographic">Morocco</ref>
+          <ref target="vt:grammar" type="subject" subtype="concept">grammar</ref>
           <note type="tags">
             <note type="tag">out:WIBARAB</note>
           </note>
@@ -46000,25 +46438,6 @@ This book is a useful reference for students of Gulf Arabic and/or Modern Standa
           <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
           <ref target="vt:ethnography" type="subject" subtype="concept">ethnography</ref>
           <ref target="vt:sociolinguistics" type="subject" subtype="concept">sociolinguistics</ref>
-        </biblStruct>
-        <biblStruct type="journalArticle" xml:id="douillet_1978_0000" corresp="http://zotero.org/groups/2165756/items/J4TMML54" n="Douillet1978">
-          <analytic>
-            <title level="a">Comment interroger en parler arabe au Baccalauréat (épreuve facultative)</title>
-            <author>
-              <forename>G.</forename>
-              <surname>Douillet</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="j">L'Arabisant</title>
-            <imprint>
-              <biblScope unit="volume">10</biblScope>
-              <biblScope unit="page">3-6</biblScope>
-              <date>1978</date>
-            </imprint>
-          </monogr>
-          <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
-          <ref target="vt:teachingmaterials" type="subject" subtype="concept">teaching materials</ref>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="doutte_1903_4445" corresp="http://zotero.org/groups/2165756/items/RXIGTQ9L" n="Doutté1903">
           <analytic>
@@ -68273,6 +68692,69 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
           <ref target="geo:morocco" type="subject" subtype="geographic">Morocco</ref>
           <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
         </biblStruct>
+        <biblStruct type="presentation" xml:id="iriarteProchazka_2025_7242" corresp="http://zotero.org/groups/2165756/items/FDXSQB5I" n="Iriarte_Díez2025">
+          <monogr>
+            <meeting>
+              <name>6th Arabic Linguistics Forum Conference</name>
+              <date>03-09-2025</date>
+              <placeName>Vienna</placeName>
+            </meeting>
+            <title level="m">Contact in Bedouin Minority Settings: Arab al-Maslakh (Beirut) and the Arabs in the Plain of Harran (Turkey) as a comparative case study</title>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Ana</forename>
+                <surname>Iriarte Díez</surname>
+              </persName>
+            </respStmt>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Stephan</forename>
+                <surname>Procházka</surname>
+              </persName>
+            </respStmt>
+            <imprint>
+              <pubPlace>Vienna</pubPlace>
+              <date>2025</date>
+            </imprint>
+          </monogr>
+          <note type="tags">
+            <note type="tag">prs:WIBARAB</note>
+          </note>
+        </biblStruct>
+        <biblStruct type="presentation" xml:id="iriarteProchazka_2026_6242" corresp="http://zotero.org/groups/2165756/items/FEBHHDZT" n="Iriarte_Díez2026a">
+          <monogr>
+            <meeting>
+              <name>16th AIDA Conference</name>
+              <date>24-06-2026</date>
+              <placeName>Catania</placeName>
+            </meeting>
+            <title level="m">Phonological, Morphological and Lexical Features of the Traditional Dialect Spoken by the Townspeople (ˁAlāwna) of the Al-ʿUlā Oasis (Saudi Arabia)</title>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Ana</forename>
+                <surname>Iriarte Díez</surname>
+              </persName>
+            </respStmt>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Stephan</forename>
+                <surname>Procházka</surname>
+              </persName>
+            </respStmt>
+            <imprint>
+              <pubPlace>Catania</pubPlace>
+              <date>2026</date>
+            </imprint>
+          </monogr>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+            <note type="tag">prs:WIBARAB</note>
+          </note>
+        </biblStruct>
         <biblStruct type="journalArticle" xml:id="iriarte_2023_4476" corresp="http://zotero.org/groups/2165756/items/FM9LM8ZL" n="Ana_Iriarte_Díez2023">
           <analytic>
             <title level="a">Topics and Topicalization in Highly Affective Communicative Contexts in Lebanese Arabic: A closer look on Participant Relevance Topics and their role in discourse</title>
@@ -69725,6 +70207,7 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
             </imprint>
           </monogr>
           <ref target="geo:jordan" type="subject" subtype="geographic">Jordan</ref>
+          <ref target="geo:levant" type="subject" subtype="geographic">Levant</ref>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="jastrow" corresp="http://zotero.org/groups/2165756/items/7R88QVU3" n="Marçais1944">
           <analytic>
@@ -72030,29 +72513,6 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
           <ref target="vt:dictionary" type="subject" subtype="concept">dictionary</ref>
           <ref target="vt:lexicon" type="subject" subtype="concept">lexicon</ref>
         </biblStruct>
-        <biblStruct type="journalArticle" xml:id="jong_1996_0001" corresp="http://zotero.org/groups/2165756/items/WRZRBD9P" n="De_Jong1996c">
-          <analytic>
-            <title level="a">Examples of levelling and counterreactions in the dialects of bedouin tribes in northwestern Sinai</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="j">Egypte / Monde Arabe</title>
-            <imprint>
-              <biblScope unit="volume">27-28</biblScope>
-              <biblScope unit="page">355-382</biblScope>
-              <date>1996</date>
-            </imprint>
-          </monogr>
-          <note/>
-          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
-          <ref target="vt:sociolinguistics" type="subject" subtype="concept">sociolinguistics</ref>
-        </biblStruct>
         <biblStruct type="journalArticle" xml:id="jong_1999_0000" corresp="http://zotero.org/groups/2165756/items/L9XHX43C" n="De_Jong1999">
           <analytic>
             <title level="a">Stress, duration, and intonation in Arabic word-level prosody</title>
@@ -72072,264 +72532,6 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
           </monogr>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
           <ref target="vt:phonology" type="subject" subtype="concept">phonology</ref>
-        </biblStruct>
-        <biblStruct type="book" xml:id="jong_2000_0001" corresp="http://zotero.org/groups/2165756/items/PD29QE7T" n="De_Jong2000b">
-          <monogr>
-            <title level="m">A grammar of the Bedouin dialects of the northern Sinai littoral: bridging the linguistic gap between the eastern and western Arab world</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-            <imprint>
-              <pubPlace>Leiden</pubPlace>
-              <publisher>Brill</publisher>
-              <date>2000</date>
-            </imprint>
-          </monogr>
-          <note/>
-          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
-          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
-          <note type="dataCollection">
-            <date type="dataCollection" cert="high" notBefore-iso="1990-01-01" notAfter-iso="1999-12-31">1990s</date>
-          </note>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="jong_2004_0000" corresp="http://zotero.org/groups/2165756/items/FC2GGDVL" n="De_Jong2004">
-          <analytic>
-            <title level="a">Characteristics of bedouin dialects in southern Sinai: preliminary observations</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Approaches to Arabic Dialects. A Collection of Articles presented to Manfred Woidich on the Occasion of his Sixtieth Birthday</title>
-            <editor>
-              <forename>Martine</forename>
-              <surname>Haak</surname>
-            </editor>
-            <editor>
-              <forename>Rudolf de</forename>
-              <surname>Jong</surname>
-            </editor>
-            <editor>
-              <forename>Kees</forename>
-              <surname>Versteegh</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Leiden</pubPlace>
-              <biblScope unit="page">151-175</biblScope>
-              <publisher>Brill</publisher>
-              <date>2004</date>
-            </imprint>
-          </monogr>
-          <note/>
-          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
-        </biblStruct>
-        <biblStruct type="encyclopediaArticle" xml:id="jong_2006_1326" corresp="http://zotero.org/groups/2165756/items/TA7SXK9S" n="Jong2006">
-          <analytic>
-            <title level="a">Bukaṛa -syndrome</title>
-            <author>
-              <forename>Rudolf de</forename>
-              <surname>Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Encyclopedia of Arabic Language and Linguistics</title>
-            <imprint>
-              <pubPlace>Leiden</pubPlace>
-              <biblScope unit="volume">1</biblScope>
-              <biblScope unit="page">320-322</biblScope>
-              <publisher>Brill</publisher>
-              <date>2006</date>
-            </imprint>
-          </monogr>
-          <ref target="vt:arabworldgeneral" type="subject" subtype="concept">Arab World general</ref>
-          <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
-          <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
-          <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
-          <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="jong_2007_0000" corresp="http://zotero.org/groups/2165756/items/6MYWQIJT" n="De_Jong2007b">
-          <analytic>
-            <title level="a">Notes on the dialects of the ʿLēgāt and Ḥamāḏah of southern Sinai</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Approaches to Arabic linguistics: presented to Kees Versteegh on the occasion of his sixtieth birthday</title>
-            <editor>
-              <forename>Everhard</forename>
-              <surname>Ditters</surname>
-            </editor>
-            <editor>
-              <forename>Harald</forename>
-              <surname>Motzki</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Leiden</pubPlace>
-              <biblScope unit="page">565-593</biblScope>
-              <publisher>Brill</publisher>
-              <date>2007</date>
-            </imprint>
-          </monogr>
-          <note/>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
-        </biblStruct>
-        <biblStruct type="book" xml:id="jong_2011_8794" corresp="http://zotero.org/groups/2165756/items/X5NBLJ5D" n="Jong2011">
-          <monogr>
-            <title level="m">A Grammar of the Bedouin Dialects of central and southern Sinai</title>
-            <idno type="ISBN">978-90-04-20101-9</idno>
-            <idno type="callNumber">PJ6799.S56 J65 2011</idno>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-            <imprint>
-              <pubPlace>Leiden : Boston</pubPlace>
-              <publisher>Brill</publisher>
-              <date>2011</date>
-            </imprint>
-          </monogr>
-          <series>
-            <title level="s">Handbuch der Orientalistik. Erste Abteilung, der Nahe und Mittlere Osten, 0169-9423</title>
-            <biblScope unit="volume">101 Bd. = Handbook of Oriental studies. The Near and Middle East</biblScope>
-          </series>
-          <note type="tags">
-            <note type="tag">Bedouins</note>
-            <note type="tag">Dialects</note>
-            <note type="tag">Egypt Sinai</note>
-            <note type="tag">Languages</note>
-            <note type="tag">Social aspects</note>
-          </note>
-          <note type="dataCollection">
-            <date type="dataCollection" cert="high" notBefore-iso="2000-01-01" notAfter-iso="2009-12-31">2000s</date>
-          </note>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="jong_cremona_1995_0000" corresp="http://zotero.org/groups/2165756/items/499R4PGI" n="De_Jong1995">
-          <analytic>
-            <title level="a">Aspects of phonology and morphology of dialects of the Northern Sinai littoral</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Proceedings of the 2nd International Conference of l’Association Internationale pour la Dialectologie Arabe (AIDA): held at Trinity Hall in the University of Cambridge, 10 – 14 September 1995</title>
-            <editor>
-              <forename>Joe</forename>
-              <surname>Cremona</surname>
-            </editor>
-            <editor>
-              <forename>Clive</forename>
-              <surname>Holes</surname>
-            </editor>
-            <editor>
-              <forename>Geoffrey</forename>
-              <surname>Khan</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Cambridge</pubPlace>
-              <biblScope unit="page">105-114</biblScope>
-              <publisher>University Publications Centre</publisher>
-              <date>1995</date>
-            </imprint>
-          </monogr>
-          <note/>
-          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:morphology" type="subject" subtype="concept">morphology</ref>
-          <ref target="vt:phonology" type="subject" subtype="concept">phonology</ref>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="jong_mifsud_2000_0000" corresp="http://zotero.org/groups/2165756/items/LCVIS4X2" n="De_Jong2000a">
-          <analytic>
-            <title level="a">Dwēġriy Arabic, a Neğdi dialect spoken in Northwestern territory</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Proceedings of the Third International Conference of AÏDA: Association Internationale de Dialectologie Arabe: held at Malta, 29 March – 2 April 1998</title>
-            <idno type="ISBN">99932-0-044-1</idno>
-            <editor>
-              <forename>Manwel</forename>
-              <surname>Mifsud</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Malta</pubPlace>
-              <biblScope unit="page">3-8</biblScope>
-              <date>2000</date>
-            </imprint>
-          </monogr>
-          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
-          <ref target="geo:saudi_arabia" type="subject" subtype="geographic">Saudi Arabia</ref>
-          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="jong_youssi_2002_0000" corresp="http://zotero.org/groups/2165756/items/HPW684S7" n="De_Jong2002">
-          <analytic>
-            <title level="a">Notes on the dialect of the ‘Abābda of south eastern Egypt</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Aspects of the dialects of Arabic today: Proceedings of the 4th Conference of the International Arabic Dialectology Association (AIDA), Marrakesh, April 1-4, 2000. In honour of Professor David Cohen</title>
-            <idno type="ISBN">9954-0-2720-3</idno>
-            <editor>
-              <forename>Abderrahim</forename>
-              <surname>Youssi</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Rabat</pubPlace>
-              <biblScope unit="page">32-42</biblScope>
-              <publisher>Amapatril</publisher>
-              <date>2002</date>
-            </imprint>
-          </monogr>
-          <ref target="geo:ras_banas" type="subject" subtype="geographic">Ras Banas</ref>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:egypt_sudan" type="subject" subtype="geographic">Egypt-Sudan</ref>
-          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
-          <ref target="vt:languageofatribe" type="subject" subtype="concept">language of a tribe</ref>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="jong_youssi_2006_0000" corresp="http://zotero.org/groups/2165756/items/EAVFN7CG" n="De_Jong2006">
-          <analytic>
-            <title level="a">Aspects of the dialect of the Mzenih of South Sinai</title>
-            <author>
-              <forename>Rudolf</forename>
-              <surname>De Jong</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">L’arabe dialectal : enquêtes, descriptions, interprétations. Actes d’AIDA 6. Travaux Offerts au Professeur Taieb Baccouche. Sous la direction de Salah Mejri (Université de la Manouba / LLI, Université de Paris 13).</title>
-            <idno type="ISBN">9954-0-2720-3</idno>
-            <editor>
-              <forename>Abderrahim</forename>
-              <surname>Youssi</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Tunis</pubPlace>
-              <biblScope unit="page">113-124</biblScope>
-              <publisher>Imprimerie Officielle de la République Tunisienne</publisher>
-              <date>2006</date>
-            </imprint>
-          </monogr>
-          <note/>
-          <ref target="geo:egypt" type="subject" subtype="geographic">Egypt</ref>
-          <ref target="geo:sinai" type="subject" subtype="geographic">Sinai</ref>
-          <ref target="vt:descriptionofdialect" type="subject" subtype="concept">description of dialect</ref>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="jouad_1988-1994_4168" corresp="http://zotero.org/groups/2165756/items/LZ8BFFXL" n="Jouad1988">
           <analytic>
@@ -78963,8 +79165,7 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
               <date>1901</date>
             </imprint>
           </monogr>
-          <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
-          <ref target="geo:sicily" type="subject" subtype="geographic">Sicily</ref>
+          <ref target="geo:yemen" type="subject" subtype="geographic">Yemen</ref>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
         </biblStruct>
@@ -78999,8 +79200,7 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
             </imprint>
           </monogr>
           <ref target="geo:hadramaut" type="subject" subtype="geographic">Hadramaut</ref>
-          <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
-          <ref target="geo:sicily" type="subject" subtype="geographic">Sicily</ref>
+          <ref target="geo:yemen" type="subject" subtype="geographic">Yemen</ref>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
         </biblStruct>
@@ -79019,7 +79219,7 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
           </monogr>
           <ref target="geo:hadramaut" type="subject" subtype="geographic">Hadramaut</ref>
           <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
-          <ref target="geo:sicily" type="subject" subtype="geographic">Sicily</ref>
+          <ref target="geo:yemen" type="subject" subtype="geographic">Yemen</ref>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
         </biblStruct>
@@ -79037,8 +79237,7 @@ Kervan. International Journal of African and Asian Studies, V. 25 N. 2 (2021): K
             </imprint>
           </monogr>
           <ref target="geo:hadramaut" type="subject" subtype="geographic">Hadramaut</ref>
-          <ref target="geo:maghreb" type="subject" subtype="geographic">Maghreb</ref>
-          <ref target="geo:sicily" type="subject" subtype="geographic">Sicily</ref>
+          <ref target="geo:yemen" type="subject" subtype="geographic">Yemen</ref>
           <ref target="vt:general_comparativestudy" type="subject" subtype="concept">general/comparative study</ref>
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
         </biblStruct>
@@ -103630,6 +103829,30 @@ Keywords: Tunisian Arabic, Bedouin Arabic, linguistic Variation, pronominal Suff
             </imprint>
           </monogr>
         </biblStruct>
+        <biblStruct type="presentation" xml:id="prochazka_2023_7262" corresp="http://zotero.org/groups/2165756/items/HRDBP2E3" n="Procházka2023b">
+          <monogr>
+            <meeting>
+              <name>47. Österreichische Linguistiktagung</name>
+              <date>08-12-2023</date>
+              <placeName>Graz</placeName>
+            </meeting>
+            <title level="m">From body parts to prepositions: On a common grammaticalization pathway in spoken Arabic varieties.</title>
+            <respStmt>
+              <resp>presenter</resp>
+              <persName>
+                <forename>Stephan</forename>
+                <surname>Procházka</surname>
+              </persName>
+            </respStmt>
+            <imprint>
+              <pubPlace>Graz</pubPlace>
+              <date>2023</date>
+            </imprint>
+          </monogr>
+          <note type="tags">
+            <note type="tag">prs:WIBARAB</note>
+          </note>
+        </biblStruct>
         <biblStruct type="bookSection" xml:id="prochazka_2023_8392" corresp="http://zotero.org/groups/2165756/items/R4XWWPVG" n="Procházka2023">
           <analytic>
             <title level="a">Morphology and verbal plurality in Arabic with a special focus on some spoken varieties in the Fertile Crescent</title>
@@ -115055,9 +115278,6 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
               <note type="url">http://books.openedition.org/ iremam/3878</note>
             </imprint>
           </monogr>
-          <series>
-            <title level="s">Livres de l’IREMAM</title>
-          </series>
           <ref target="geo:sfax" type="subject" subtype="geographic">Sfax</ref>
           <ref target="geo:tunisia" type="subject" subtype="geographic">Tunisia</ref>
           <ref target="vt:maghreb" type="subject" subtype="concept">Maghreb</ref>
@@ -119832,7 +120052,7 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
         <biblStruct type="presentation" xml:id="sramo_wuensche_2025_9271" corresp="http://zotero.org/groups/2165756/items/4LI9VFW9" n="Wünsche2025">
           <monogr>
             <meeting>
-              <name>ALiF (Arabic Linguistics Forum) Conference</name>
+              <name>6th Arabic Linguistics Forum Conference</name>
               <date>03.09.2025</date>
               <placeName>University of Vienna</placeName>
             </meeting>
@@ -120596,6 +120816,22 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
             <imprint>
               <biblScope unit="page">1-32</biblScope>
               <date>2025</date>
+            </imprint>
+          </monogr>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
+        </biblStruct>
+        <biblStruct type="book" xml:id="stocker_2027_2318" corresp="http://zotero.org/groups/2165756/items/7GBDTYGG" n="Stocker">
+          <monogr>
+            <title level="m">Interdisciplinary perspectives on 'tribe' in the Middle East and North Africa</title>
+            <editor>
+              <forename>Laura</forename>
+              <surname>Stocker</surname>
+            </editor>
+            <imprint>
+              <publisher>De Gruyter</publisher>
+              <date/>
             </imprint>
           </monogr>
           <note type="tags">
@@ -124892,7 +125128,7 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
         </biblStruct>
         <biblStruct type="thesis" xml:id="torzullo_2026_2927" corresp="http://zotero.org/groups/2165756/items/54PKB8Q8" n="Torzullo2026">
           <monogr>
-            <title level="m">The dialect of the Bani Ṣaxar in Jordan. PhD thesis</title>
+            <title level="m">The dialect of the Bani Ṣaxar in Jordan</title>
             <author>
               <forename>Antonella</forename>
               <surname>Torzullo</surname>
@@ -124900,8 +125136,12 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
             <imprint>
               <pubPlace>Vienna</pubPlace>
               <date>2026</date>
+              <note type="thesisType">PhD thesis</note>
             </imprint>
           </monogr>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
         </biblStruct>
         <biblStruct type="journalArticle" xml:id="tosco_1984_0000" corresp="http://zotero.org/groups/2165756/items/XS5SKR6D" n="Tosco1984">
           <analytic>
@@ -133729,9 +133969,9 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
             <title level="s">Routledge language handbooks</title>
           </series>
         </biblStruct>
-        <biblStruct type="manuscript" xml:id="younes_2021_2948" corresp="http://zotero.org/groups/2165756/items/4FHPEQFY" n="Younes2021">
+        <biblStruct type="book" xml:id="younes_2021_2948" corresp="http://zotero.org/groups/2165756/items/4FHPEQFY" n="Younes2021">
           <monogr>
-            <title level="m">Glossaire des tribus bédouines du sous-groupe Ca de la vallée de la Békaa (Liban)</title>
+            <title level="m">Glossaire des tribus bédouines du sous-groupe Ca de la vallée de la Békaa (Liban). Unpublished manuscript</title>
             <author>
               <forename>Igor</forename>
               <surname>Younes</surname>
@@ -135721,6 +135961,31 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
               <date>2025</date>
             </imprint>
           </monogr>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:saudi_arabia" type="subject" subtype="geographic">Saudi Arabia</ref>
+          <note type="tags">
+            <note type="tag">out:WIBARAB</note>
+          </note>
+        </biblStruct>
+        <biblStruct type="thesis" xml:id="zarb_2026_6673" corresp="http://zotero.org/groups/2165756/items/TK3FY7NR" n="Zarb2026b">
+          <monogr>
+            <title level="m">The dialect(s) of the Rašāyda Tribe</title>
+            <author>
+              <forename>Maria Rebecca</forename>
+              <surname>Zarb</surname>
+            </author>
+            <imprint>
+              <date>2026</date>
+              <note type="thesisType">PhD thesis</note>
+            </imprint>
+          </monogr>
+          <ref target="geo:arabian_peninsula" type="subject" subtype="geographic">Arabian Peninsula</ref>
+          <ref target="geo:hail_reg" type="subject" subtype="geographic">Ha'il Region</ref>
+          <ref target="geo:jordan" type="subject" subtype="geographic">Jordan</ref>
+          <ref target="geo:kuwait" type="subject" subtype="geographic">Kuwait</ref>
+          <ref target="geo:sudan" type="subject" subtype="geographic">Sudan</ref>
+          <ref target="vt:bedouindialect" type="subject" subtype="concept">bedouin dialect</ref>
+          <ref target="vt:grammar" type="subject" subtype="concept">grammar</ref>
           <note type="tags">
             <note type="tag">out:WIBARAB</note>
           </note>
@@ -137017,6 +137282,16 @@ Keywords:diminutives, hypocoristics, morphological richness, pet-centered speech
           <ref target="vt:linguistics_dialectology" type="subject" subtype="concept">linguistics/dialectology</ref>
           <ref target="vt:syntax" type="subject" subtype="concept">syntax</ref>
           <ref target="vt:transcribedtexts" type="subject" subtype="concept">transcribed texts</ref>
+        </biblStruct>
+        <biblStruct type="journalArticle" xml:id="zoteroItem_7S7SVZFC" corresp="http://zotero.org/groups/2165756/items/7S7SVZFC" n="zoteroItem_7S7SVZFC">
+          <analytic>
+            <title level="a"/>
+          </analytic>
+          <monogr>
+            <imprint>
+              <date/>
+            </imprint>
+          </monogr>
         </biblStruct>
         <biblStruct type="book" xml:id="zoubid_2011_0000" corresp="http://zotero.org/groups/2165756/items/NUV5E9A4" n="Zoubid2011">
           <monogr>
