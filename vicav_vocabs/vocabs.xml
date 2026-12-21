@@ -300,12 +300,21 @@
         </taxonomy>
         
         
+        <taxonomy xml:id="aspect">
+          <category xml:id="aspect.imperfective"><catDesc xml:lang="en"><term>imperfective</term></catDesc></category>                   
+          <category xml:id="aspect.perfective"><catDesc xml:lang="en"><term>perfective</term></catDesc></category>                   
+        </taxonomy>
+        
         <taxonomy xml:id="case">
           <category xml:id="case.vocative"><catDesc xml:lang="en"><term>vocative</term></catDesc></category>                   
         </taxonomy>
         
         <taxonomy xml:id="degree">
           <category xml:id="degree.elative"><catDesc xml:lang="en"><term>elative</term></catDesc></category>                   
+        </taxonomy>
+        
+        <taxonomy xml:id="derivationType">
+          <category xml:id="derivationType.diminutive"><catDesc xml:lang="en"><term>diminutive</term></catDesc></category>                   
         </taxonomy>
         
         <taxonomy xml:id="derivedVerbClass">
