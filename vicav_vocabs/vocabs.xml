@@ -297,8 +297,7 @@
               <term>profession</term>
             </catDesc>
           </category>
-        </taxonomy>
-        
+        </taxonomy>        
         
         <taxonomy xml:id="aspect">
           <category xml:id="aspect.imperfective"><catDesc xml:lang="en"><term>imperfective</term></catDesc></category>                   
@@ -434,8 +433,7 @@
           <category xml:id="pos.verb"><catDesc xml:lang="en"><term>verb</term></catDesc></category>
           <category xml:id="pos.verbalNoun"><catDesc xml:lang="en"><term>verbalNoun</term></catDesc></category>
           <category xml:id="pos.verbalPhrase"><catDesc xml:lang="en"><term>verbalPhrase</term></catDesc></category>
-          <category xml:id="pos.Particle"><catDesc xml:lang="en"><term>vocativeParticle</term></catDesc></category>
-          
+          <category xml:id="pos.Particle"><catDesc xml:lang="en"><term>vocativeParticle</term></catDesc></category>          
         </taxonomy>
         
         <taxonomy xml:id="valency">
